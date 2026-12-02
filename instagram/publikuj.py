@@ -42,7 +42,7 @@ def volaj(metoda: str, cesta: str, **params) -> dict:
     return data
 
 
-def zverejni(p: dict) -> str:
+def zverejni(p: dict, len_test: bool = False) -> str:
     kont = volaj("POST", f"{IG_ID}/media", media_type="REELS", video_url=p["video_url"],
                  caption=p.get("popis", ""), share_to_feed="true")["id"]
     for _ in range(60):  # max ~10 min
@@ -54,6 +54,8 @@ def zverejni(p: dict) -> str:
             raise RuntimeError(f"kontajner {st.get('status_code')}: {st.get('status')}")
     else:
         raise RuntimeError("kontajner sa nespracoval do 10 minút")
+    if len_test:
+        return f"kontajner {kont} (nezverejnené)"
     return volaj("POST", f"{IG_ID}/media_publish", creation_id=kont)["id"]
 
 
@@ -64,6 +66,15 @@ def main() -> int:
     plan = json.loads(PLAN.read_text(encoding="utf-8")) if PLAN.exists() else []
     zmena = False
     for p in plan:
+        if p.get("stav") == "test":  # skúška: kontajner sa vytvorí, ale nezverejní
+            try:
+                p["vysledok"] = zverejni(p, len_test=True)
+                p["stav"] = "test_ok"
+            except Exception as e:  # noqa: BLE001
+                p["stav"], p["chyba"] = "test_chyba", str(e)[:400]
+            print(f"Test {p['id']}: {p['stav']}")
+            zmena = True
+            continue
         if p.get("stav") != "caka":
             continue
         cas = datetime.fromisoformat(p["cas_utc"].replace("Z", "+00:00"))
