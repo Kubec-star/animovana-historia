@@ -63,6 +63,9 @@ def zverejni(p: dict, len_test: bool = False) -> str:
 
 
 def main() -> int:
+    if "--caka" in sys.argv:  # pre workflow: 0 = niečo ešte čaká na zverejnenie
+        plan = json.loads(PLAN.read_text(encoding="utf-8")) if PLAN.exists() else []
+        return 0 if any(p.get("stav") in ("caka", "test") for p in plan) else 1
     if not TOKEN or not IG_ID:
         print("Chýba IG_TOKEN alebo IG_USER_ID.")
         return 1
