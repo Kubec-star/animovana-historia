@@ -25,6 +25,8 @@ API = os.environ.get("IG_API", "https://graph.facebook.com/v23.0").rstrip("/")
 TOKEN = os.environ.get("IG_TOKEN", "")
 IG_ID = os.environ.get("IG_USER_ID", "")
 MAX_POKUSOV = 3
+# Obal reelu = snímka s veľkým nápisom názvu (v 1,6 s je celý, odchádza od 2,6 s).
+OBAL_MS = 1600
 
 
 def teraz() -> datetime:
@@ -44,7 +46,8 @@ def volaj(metoda: str, cesta: str, **params) -> dict:
 
 def zverejni(p: dict, len_test: bool = False) -> str:
     kont = volaj("POST", f"{IG_ID}/media", media_type="REELS", video_url=p["video_url"],
-                 caption=p.get("popis", ""), share_to_feed="true")["id"]
+                 caption=p.get("popis", ""), share_to_feed="true",
+                 thumb_offset=str(p.get("obal_ms", OBAL_MS)))["id"]
     for _ in range(60):  # max ~10 min
         time.sleep(10)
         st = volaj("GET", kont, fields="status_code,status")
