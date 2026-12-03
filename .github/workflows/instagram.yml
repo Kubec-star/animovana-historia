@@ -1,9 +1,10 @@
 name: Instagram – zverejnenie naplánovaných reelov
 
 # Plánovač GitHubu (cron) býva oneskorený alebo vynechá beh, preto beh sám stráži plán:
-# kým je niečo „caka“, každých 5 min skontroluje plán, po ~5,5 h sa spustí znova
+# kým je niečo „caka“, každých 5 min skontroluje plán, po ~50 min spustí ďalší beh
 # (workflow_dispatch cez GITHUB_TOKEN je povolený) a skončí, až keď nič nečaká.
-# Cron ostáva ako záloha, nové položky beh naštartuje aj z publikuj_instagram.py.
+# Krátke behy: 3. 12. GitHub stratil server pri 6-hodinovom behu a reťaz sa pretrhla.
+# Cron každých 15 min je záloha (čakajúci beh vo fronte), nové položky beh naštartuje aj publikuj_instagram.py.
 
 on:
   schedule:
@@ -21,14 +22,14 @@ concurrency:
 jobs:
   zverejni:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Zverejňovať, čo je na rade (stráži plán ~5,5 h)
+      - name: Zverejňovať, čo je na rade (stráži plán ~50 min)
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -36,7 +37,7 @@ jobs:
         run: |
           git config user.name "animovana-historia-bot"
           git config user.email "actions@users.noreply.github.com"
-          koniec=$((SECONDS + 330 * 60))
+          koniec=$((SECONDS + 50 * 60))
           while :; do
             python instagram/publikuj.py || true
             if ! git diff --quiet instagram/plan.json; then
