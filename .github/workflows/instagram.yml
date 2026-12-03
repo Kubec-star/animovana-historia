@@ -32,6 +32,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "animovana-historia-bot"
           git config user.email "actions@users.noreply.github.com"
