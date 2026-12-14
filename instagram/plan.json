@@ -337,7 +337,8 @@
   "popis": "Armáda prijala medveďa. Dostal číslo, hodnosť aj pivo. 🐻 Poznali ste ho?\n\n#historia #zaujimavosti #vedelisi #pribehy",
   "stav": "zverejnene",
   "media_id": "18150284434589272",
-  "zverejnene_utc": "2026-12-12T06:04:42Z"
+  "zverejnene_utc": "2026-12-12T06:04:42Z",
+  "zmazane_video": "2026-12-14T06:05:57Z"
  },
  {
   "id": "2026-12-07-svedsko-dagen-h-1967-sk",
@@ -415,8 +416,8 @@
   "cas_bratislava": "2026-12-14 07:00",
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-11-velblud-armada-1856-sk.mp4",
   "popis": "Americká armáda si objednala ťavy. Do Texasu. 🐪\n\n#historia #zaujimavosti #vedelisi #tavy",
-  "stav": "caka",
-  "pokusy": 2,
+  "stav": "chyba",
+  "pokusy": 3,
   "chyba": "500 An unknown error has occurred."
  },
  {
