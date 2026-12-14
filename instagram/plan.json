@@ -415,7 +415,9 @@
   "cas_bratislava": "2026-12-14 07:00",
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-11-velblud-armada-1856-sk.mp4",
   "popis": "Americká armáda si objednala ťavy. Do Texasu. 🐪\n\n#historia #zaujimavosti #vedelisi #tavy",
-  "stav": "caka"
+  "stav": "caka",
+  "pokusy": 1,
+  "chyba": "500 An unknown error has occurred."
  },
  {
   "id": "2026-12-11-wrong-way-corrigan-1938-sk",
