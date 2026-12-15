@@ -403,7 +403,8 @@
   "popis": "Britania vyhlásila vojnu kvôli jednému uchu. 👂 Veľmi prekvapivé, však?\n\n#historia #zaujimavosti #vedelisi #vojna",
   "stav": "zverejnene",
   "media_id": "18258645937310284",
-  "zverejnene_utc": "2026-12-13T14:03:18Z"
+  "zverejnene_utc": "2026-12-13T14:03:18Z",
+  "zmazane_video": "2026-12-15T14:05:07Z"
  },
  {
   "id": "2026-12-11-zarafa-1827-sk",
@@ -481,7 +482,9 @@
   "cas_bratislava": "2026-12-15 15:00",
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-12-piltdown-1912-sk.mp4",
   "popis": "Štyridsať rokov si vedci mysleli, že orangutan je náš predok. 🦧\n\n#historia #zaujimavosti #vedelisi #veda",
-  "stav": "caka"
+  "stav": "zverejnene",
+  "media_id": "18120916655276015",
+  "zverejnene_utc": "2026-12-15T14:05:06Z"
  },
  {
   "id": "2026-12-13-defenestracia-1618-sk",
