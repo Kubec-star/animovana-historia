@@ -545,7 +545,8 @@
   "popis": "Británia dobyla skalu, na ktorej sa nedá ani stáť\n\n#historia #zaujimavosti #studenavojna",
   "stav": "zverejnene",
   "media_id": "18117512903179819",
-  "zverejnene_utc": "2026-12-16T18:02:52Z"
+  "zverejnene_utc": "2026-12-16T18:02:52Z",
+  "zmazane_video": "2026-12-18T18:04:21Z"
  },
  {
   "id": "2026-12-14-kavovar-cambridge-1991-sk",
@@ -623,7 +624,9 @@
   "cas_bratislava": "2026-12-18 19:00",
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-16-telefon-bell-gray-1876-sk.mp4",
   "popis": "Telefón vynašli dvaja muži. V ten istý deň.\n\n#historia #zaujimavosti #telefon",
-  "stav": "caka"
+  "stav": "zverejnene",
+  "media_id": "17934009396183073",
+  "zverejnene_utc": "2026-12-18T18:04:20Z"
  },
  {
   "id": "2026-12-16-parny-kon-1830-sk",
