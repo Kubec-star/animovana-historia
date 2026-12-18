@@ -512,7 +512,8 @@
   "popis": "Hitler uveril mŕtvemu majorovi, ktorý nikdy neexistoval. 🕵️\n\n#historia #zaujimavosti #vedelisi #ww2",
   "stav": "zverejnene",
   "media_id": "18437475955151343",
-  "zverejnene_utc": "2026-12-16T06:04:17Z"
+  "zverejnene_utc": "2026-12-16T06:04:17Z",
+  "zmazane_video": "2026-12-18T06:05:47Z"
  },
  {
   "id": "2026-12-13-synoda-mrtvoly-897-sk",
@@ -590,7 +591,9 @@
   "cas_bratislava": "2026-12-18 07:00",
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-15-vojna-o-tresku-1958-sk.mp4",
   "popis": "Island nemá armádu. A trikrát porazil Britániu.\n\n#historia #zaujimavosti #island",
-  "stav": "caka"
+  "stav": "zverejnene",
+  "media_id": "18043622063895244",
+  "zverejnene_utc": "2026-12-18T06:05:46Z"
  },
  {
   "id": "2026-12-15-kralici-plot-1901-sk",
