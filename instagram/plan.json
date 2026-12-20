@@ -770,5 +770,13 @@
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-20-bitka-o-slede-1429-sk.mp4",
   "popis": "Tisíce vojakov prehrali s vozmi plnými sleďov.\n\n#historia #zaujimavosti #stredovek #francuzsko",
   "stav": "caka"
+ },
+ {
+  "id": "2026-12-20-rumova-vzbura-1808-sk",
+  "cas_utc": "2026-12-23T06:00:00Z",
+  "cas_bratislava": "2026-12-23 07:00",
+  "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-20-rumova-vzbura-1808-sk.mp4",
+  "popis": "Austrália mala jediný vojenský prevrat. Kvôli rumu.\n\n#historia #zaujimavosti #australia #prevrat",
+  "stav": "caka"
  }
 ]
