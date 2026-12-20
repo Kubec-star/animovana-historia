@@ -622,7 +622,8 @@
   "popis": "Väzeň utiekol z hradu v debne. Vyniesli ho strážcovia.\n\n#historia #zaujimavosti #holandsko",
   "stav": "zverejnene",
   "media_id": "18117661016174475",
-  "zverejnene_utc": "2026-12-18T14:01:24Z"
+  "zverejnene_utc": "2026-12-18T14:01:24Z",
+  "zmazane_video": "2026-12-20T14:04:25Z"
  },
  {
   "id": "2026-12-16-telefon-bell-gray-1876-sk",
@@ -700,7 +701,9 @@
   "cas_bratislava": "2026-12-20 15:00",
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-17-monopoly-zajatci-1941-sk.mp4",
   "popis": "Zajatcom posielali Monopoly. Vnútri bola cesta von.\n\n#historia #zaujimavosti #monopoly",
-  "stav": "caka"
+  "stav": "zverejnene",
+  "media_id": "18117892673336226",
+  "zverejnene_utc": "2026-12-20T14:04:25Z"
  },
  {
   "id": "2026-12-18-banic-padak-1914-sk",
