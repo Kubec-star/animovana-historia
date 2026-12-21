@@ -666,7 +666,8 @@
   "popis": "Atény vyhnali muža. Jeho meno na črep napísal on sám.\n\n#historia #zaujimavosti #atenyantika",
   "stav": "zverejnene",
   "media_id": "17968829307257360",
-  "zverejnene_utc": "2026-12-19T14:01:29Z"
+  "zverejnene_utc": "2026-12-19T14:01:29Z",
+  "zmazane_video": "2026-12-21T14:05:20Z"
  },
  {
   "id": "2026-12-17-hutt-river-1970-sk",
@@ -744,7 +745,9 @@
   "cas_bratislava": "2026-12-21 15:00",
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-18-vianocne-primerie-1914-sk.mp4",
   "popis": "Vojna sa zastavila. Nikto to nenariadil.\n\n#historia #zaujimavosti #vianoce #prvasvetovavojna",
-  "stav": "caka"
+  "stav": "zverejnene",
+  "media_id": "17998526601115286",
+  "zverejnene_utc": "2026-12-21T14:05:19Z"
  },
  {
   "id": "2026-12-19-tudor-lad-1833-sk",
