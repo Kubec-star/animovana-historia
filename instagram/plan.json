@@ -688,7 +688,8 @@
   "popis": "Londýn horel. Úradník zachraňoval parmezán.\n\n#historia #zaujimavosti #londyn",
   "stav": "zverejnene",
   "media_id": "18142334944631790",
-  "zverejnene_utc": "2026-12-20T06:03:15Z"
+  "zverejnene_utc": "2026-12-20T06:03:15Z",
+  "zmazane_video": "2026-12-22T06:05:17Z"
  },
  {
   "id": "2026-12-17-guinness-9000-1759-sk",
@@ -766,7 +767,9 @@
   "cas_bratislava": "2026-12-22 07:00",
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-19-turek-saha-1770-sk.mp4",
   "popis": "Šachový robot hral s Napoleonom. Vo vnútri sedel človek.\n\n#historia #zaujimavosti #sach #robot",
-  "stav": "caka"
+  "stav": "zverejnene",
+  "media_id": "18130398964933454",
+  "zverejnene_utc": "2026-12-22T06:05:17Z"
  },
  {
   "id": "2026-12-19-konzerva-otvarac-1810-sk",
