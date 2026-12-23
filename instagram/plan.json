@@ -743,7 +743,8 @@
   "popis": "Letný čas nevymyslel Franklin. Vtipkoval o sviečkach.\n\n#historia #zaujimavosti #letnycas #franklin",
   "stav": "zverejnene",
   "media_id": "18275104120306317",
-  "zverejnene_utc": "2026-12-21T10:02:05Z"
+  "zverejnene_utc": "2026-12-21T10:02:05Z",
+  "zmazane_video": "2026-12-23T10:04:20Z"
  },
  {
   "id": "2026-12-18-vianocne-primerie-1914-sk",
@@ -821,7 +822,9 @@
   "cas_bratislava": "2026-12-23 11:00",
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-20-helgoland-zanzibar-1890-sk.mp4",
   "popis": "Nemecko vymenilo kus Afriky za malý ostrov v Severnom mori.\n\n#historia #zaujimavosti #nemecko #afrika",
-  "stav": "caka"
+  "stav": "zverejnene",
+  "media_id": "18125340952959054",
+  "zverejnene_utc": "2026-12-23T10:04:19Z"
  },
  {
   "id": "2026-12-20-byron-medved-1807-sk",
