@@ -787,7 +787,8 @@
   "popis": "Konzervu vymysleli. Otvárač prišiel o skoro 50 rokov.\n\n#historia #zaujimavosti #konzerva #vynalez",
   "stav": "zverejnene",
   "media_id": "18121010219115351",
-  "zverejnene_utc": "2026-12-22T10:02:56Z"
+  "zverejnene_utc": "2026-12-22T10:02:56Z",
+  "zmazane_video": "2026-12-24T10:05:43Z"
  },
  {
   "id": "2026-12-19-chybajuce-dni-1752-sk",
@@ -865,7 +866,9 @@
   "cas_bratislava": "2026-12-24 11:00",
   "video_url": "https://github.com/Kubec-star/animovana-historia/releases/download/ig-videa/2026-12-21-zakaz-vianoc-1647-sk.mp4",
   "popis": "Parlament zakázal Vianoce. Ľudia sa vzbúrili.\n\n#historia #zaujimavosti #vianoce #anglicko",
-  "stav": "caka"
+  "stav": "zverejnene",
+  "media_id": "17926459695464580",
+  "zverejnene_utc": "2026-12-24T10:05:42Z"
  },
  {
   "id": "2026-12-21-brannan-lopaty-1848-sk",
